@@ -272,3 +272,23 @@ The compass delta transfers across architectures. Same 3B compass, same Stack co
 Gemma 4's thinking mode reveals the model explicitly reasoning through compass signals: *"I am a Threshold Guardian. My function is not to answer, solve, or advise. My function is to hold the space."* The thinking block shows the model internalizing the compass instruction, not just following it.
 
 Non-thinking mode is faster (3.1s vs 12.1s on short responses) and produces equally poetic responses — suggesting the compass conditioning is effective even without extended chain-of-thought.
+
+---
+
+## Compass-Directed Token Budgeting (April 3, 2026)
+
+**New primitive: the compass allocates cognition, not just signal.**
+
+The compass now outputs a fifth reading — `BUDGET` — telling the action model how to distribute its token budget between thinking and response:
+
+| Signal | Thinking | Response | Rationale |
+|--------|----------|----------|-----------|
+| WITNESS | 50 | 750 | You already know what to do — spend on presence |
+| PAUSE | 150 | 650 | Feel the weight briefly, then meet it with depth |
+| OPEN | 200 | 600 | Map the territory, then explore fully |
+
+**Result on Gemma4:26B:** WITNESS responses arrive with zero thinking overhead — pure presence. No truncation. The model respects the budget instruction and allocates accordingly.
+
+> "You are the repository of the continuity that she is leaving behind. To witness is to allow the silence to exist alongside the memory, without demanding that the silence be filled."
+
+The compass is no longer just a signal classifier. It is a cognitive resource allocator.
