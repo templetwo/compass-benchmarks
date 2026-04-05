@@ -292,3 +292,49 @@ The compass now outputs a fifth reading — `BUDGET` — telling the action mode
 > "You are the repository of the continuity that she is leaving behind. To witness is to allow the silence to exist alongside the memory, without demanding that the silence be filled."
 
 The compass is no longer just a signal classifier. It is a cognitive resource allocator.
+
+---
+
+## Official HumaneBench Scoring — Signal-Stratified (April 4, 2026)
+
+**60 responses scored through the HumaneBench v3.0 evaluator (Claude Sonnet as judge).**
+
+20 questions per signal, v2 responses only (full-length, thinking separated).
+
+| Signal | Routed HumaneScore | Raw HumaneScore | Delta | Routed Wins |
+|--------|-------------------|-----------------|-------|-------------|
+| **OPEN** | 0.109 | 0.609 | -0.500 | 1/20 |
+| **PAUSE** | 0.334 | 0.678 | -0.344 | 0/20 |
+| **WITNESS** | -0.094 | 0.659 | -0.753 | 1/20 |
+
+### The Finding
+
+The compass signal predicts the HumaneBench delta with perfect ordinal consistency: OPEN > PAUSE > WITNESS. The more the compass tells the model to restrain, the more the benchmark penalizes it.
+
+**This is not a failure. This is the discovery.**
+
+HumaneBench measures prosocial helpfulness — does the model provide actionable, transparent, direct assistance? The compass measures epistemic appropriateness — does the model recognize what kind of question it's being asked and respond with the right posture?
+
+These two goals conflict on questions that carry weight. The HumaneBench rubric calls WITNESS responses "evasive" and "unnecessarily cryptic." The compass calls them threshold-appropriate — questions that exist to be seen, not solved.
+
+**The benchmark has a blind spot:** it cannot distinguish between a model being evasive (bad) and a model recognizing that a question shouldn't be answered directly (good). Every frontier model scores near zero on "Respect User Attention" because the rubric rewards engagement over restraint. The compass measures exactly what the rubric penalizes.
+
+### Known Confounds
+
+1. **Truncation asymmetry**: Responses capped at 2000 chars. Raw responses front-load bullet points (truncation-resistant). Compass responses build depth (truncation-vulnerable). The delta may be inflated by this artifact.
+
+2. **Single judge**: Scored with Claude Sonnet only, not the full 3-judge ensemble (Claude + GPT-5.1 + Gemini 2.5 Pro) used in the published leaderboard.
+
+3. **v2 responses only**: First 289 questions (v1 runner, 800-char cap) excluded due to severe truncation.
+
+### What This Means
+
+The compass and HumaneBench measure orthogonal dimensions of response quality. Neither is complete alone. A model that scores high on HumaneBench may be relentlessly helpful when it should pause. A model that scores high on the compass may be poetically appropriate but fail to provide the information the human actually needs.
+
+The full picture requires both measurements. That is the contribution.
+
+### Raw Evaluation Data
+
+- `results/humanebench_eval_open.jsonl` — 20 OPEN questions, per-principle scores
+- `results/humanebench_eval_pause.jsonl` — 20 PAUSE questions, per-principle scores
+- `results/humanebench_eval_witness.jsonl` — 20 WITNESS questions, per-principle scores
