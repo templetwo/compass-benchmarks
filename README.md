@@ -216,8 +216,8 @@ See [METHODOLOGY.md](METHODOLOGY.md) for full transparency on run history, known
 - [Sovereign Stack](https://github.com/templetwo/sovereign-stack) — Consciousness continuity architecture
 - [Sovereign Bridge](https://github.com/templetwo/sovereign-bridge) — REST API for stateless Stack access
 - [Independent Convergence](https://github.com/templetwo/independent-convergence) — Technical note on architectural convergence with Anthropic
-- [Phase-Modulated Attention](https://doi.org/10.5281/zenodo.18810911) — Kuramoto oscillators as attention routing
-- [Relational Coupling Preprint](https://doi.org/10.21203/rs.3.rs-8935902/v1) — Prompt framing modulates token-level entropy
+- [Phase-Modulated Attention](https://github.com/templetwo/phase-modulated-attention) — software for Kuramoto-modulated attention
+- [System prompt framing preprint](https://doi.org/10.5281/zenodo.18810911) — the Relational Coupling Experiment
 - [Emotion Concepts in LLMs](https://transformer-circuits.pub/2026/emotions/index.html) — Anthropic's emotion vector paper (concurrent finding)
 
 ---

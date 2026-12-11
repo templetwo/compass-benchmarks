@@ -312,15 +312,13 @@ Spearman, L., Greenblatt, R., et al. (2024). CAST. arXiv:2405.14757.
 
 Turner, A.M., Thiergart, L., Leech, G., et al. (2024). Activation Addition. TACL.
 
-Vasquez, A. (2025). Kuramoto Oscillator Consciousness Measurement Instrument. OSF. https://doi.org/10.17605/OSF.IO/T65VS
+Vasquez Sr., A. J. (2026). Entropic Relational Computing: The Universal Alignment Attractor (IRIS Gate). OSF. https://doi.org/10.17605/OSF.IO/T65VS
 
-Vasquez, A. (2026). The Phenomenological Compass. Zenodo. https://doi.org/10.5281/zenodo.19377144
+Vasquez Sr., A. J. (2026). The Phenomenological Compass. Zenodo. https://doi.org/10.5281/zenodo.19377144
 
-Vasquez, A. (2026). Phase-Modulated Attention. Zenodo. https://doi.org/10.5281/zenodo.18810911
+Vasquez Sr., A. J. (2026). System Prompt Framing Induces Attention-Dependent Entropy Regime Switching in Transformer Token Generation. Zenodo. https://doi.org/10.5281/zenodo.18810911
 
-Vasquez, A. (2026). Independent Convergence. Zenodo. https://doi.org/10.5281/zenodo.19377909
-
-Vasquez, A. (2026). Relational Coupling in Frozen Language Models: Prompt Framing Modulates Token-Level Entropy Through Attention-Mediated Interaction. Research Square. https://doi.org/10.21203/rs.3.rs-8935902/v1
+Vasquez Sr., A. J. (2026). Independent Convergence. Zenodo. https://doi.org/10.5281/zenodo.19377909
 
 Wang, Y., Zhang, J., et al. (2024). AutoMix. arXiv:2406.11863.
 
@@ -334,7 +332,7 @@ All code, data, trained adapters, and evaluation results are publicly available 
 - Compass Benchmarks: https://github.com/templetwo/compass-benchmarks
 - Sovereign Stack: https://github.com/templetwo/sovereign-stack
 - Sovereign Bridge: https://github.com/templetwo/sovereign-bridge
-- Relational Coupling Preprint: https://doi.org/10.21203/rs.3.rs-8935902/v1
+- [System prompt framing preprint](https://doi.org/10.5281/zenodo.18810911) — the Relational Coupling Experiment
 - Complete governance lineage: https://github.com/templetwo
 
 ---
